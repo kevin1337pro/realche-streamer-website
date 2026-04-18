@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum | realChe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0E0E12;
+            --surface: #1B1B20;
+            --text: #D7D7DC;
+            --white: #F5F5F7;
+            --accent: #9146FF;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Inter", sans-serif;
+            background: radial-gradient(circle at 15% 10%, rgba(145, 70, 255, 0.14), transparent 45%), var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+        .wrap {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4rem;
+        }
+        h1 {
+            font-family: "Bebas Neue", sans-serif;
+            letter-spacing: 2px;
+            color: var(--white);
+            font-size: clamp(2.4rem, 7vw, 3.8rem);
+            margin-bottom: 1rem;
+        }
+        h2 {
+            color: var(--white);
+            margin: 1.6rem 0 0.55rem;
+            font-size: 1.1rem;
+        }
+        p, li { opacity: 0.92; }
+        .note {
+            margin-top: 1.2rem;
+            border-left: 3px solid var(--accent);
+            padding-left: 0.8rem;
+            opacity: 0.9;
+        }
+        a { color: var(--accent); }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+        <h1>Impressum</h1>
+        <p>Angaben gemaess Paragraf 5 TMG.</p>
+
+        <h2>Verantwortlich fuer den Inhalt</h2>
+        <p>
+            realChe<br>
+            Musterstrasse 1<br>
+            12345 Musterstadt<br>
+            Deutschland
+        </p>
+
+        <h2>Kontakt</h2>
+        <p>
+            E-Mail: kontakt@realche.de<br>
+            Discord: discord.gg/realche
+        </p>
+
+        <h2>Hinweis</h2>
+        <p>Bitte alle Platzhalterdaten vor produktivem Einsatz durch echte Angaben ersetzen.</p>
+
+        <p class="note"><a href="index.html">Zurueck zur Startseite</a></p>
+    </main>
+</body>
+</html>
